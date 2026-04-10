@@ -1,0 +1,5 @@
+# SDLC worktrees (used by /proceed for parallel session isolation)
+.worktrees/
+
+# SDLC local BUG counter (per-project state, not shared)
+.sdlc/.next-bug
